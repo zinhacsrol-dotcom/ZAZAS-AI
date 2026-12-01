@@ -364,12 +364,7 @@ async function createDraft() {
 
     output.textContent = data.reply || "A resposta chegou vazia. Tente novamente.";
   } catch (error) {
-    output.textContent =
-      "✧ RASCUNHO DO SEU PROJETO\n\n" +
-      "Ferramenta: " + currentTool + "\n\n" +
-      "Sua ideia:\n" + prompt + "\n\n" +
-      "A interface está funcionando, mas a inteligência artificial ainda não foi conectada. Esta é uma prévia, não uma resposta gerada por IA.";
-  }
+    output.textContent = "Erro de conexão: " + error.message;
 }
 
 function clearDraft() {
