@@ -363,7 +363,7 @@ async function createDraft() {
     }
 
     output.textContent = data.reply || "A resposta chegou vazia. Tente novamente.";
- catch (error) {
+  } catch (error) {
     output.textContent = "Erro de conexão: " + error.message;
   }
 }
